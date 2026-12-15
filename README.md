@@ -1,5 +1,4 @@
 # Salt Analysis Simulator 
-It helps the user/students to get to know about the tests and reactions of salts
 # TEST:
 
 1.Flame test
@@ -8,8 +7,7 @@ It helps the user/students to get to know about the tests and reactions of salts
 
 3.Anion analysis
 
-# Random salt analysis 
-.random salt is given. Identify the salt 
+# Random salt analysis mode available
 
 
 click here to run the website 
